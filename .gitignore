@@ -1,64 +1,59 @@
- # Maven
- target/
- .mvn/wrapper/maven-wrapper.jar
+﻿# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
 
- # IntelliJ IDEA
- .idea/
- *.iml
- *.iws
- *.ipr
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+/shelf/
+/workspace.xml
+/httpRequests/
 
- # Eclipse
- .apt_generated/
- .classpath
- .factorypath
- .project
- .settings/
- .springBeans
- .sts4-cache
+# Eclipse
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
 
- # NetBeans
- /nbproject/private/
- /nbbuild/
- /dist/
- /nbdist/
- /.nb-gradle/
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
 
- # VS Code
- .vscode/
+# VS Code
+.vscode/
 
- # Build output
- build/
+# Build output
+build/
 
- # Logs
- *.log
+# Logs
+*.log
 
- # Operating System
- .DS_Store
- Thumbs.db
+# Operating System
+.DS_Store
+Thumbs.db
 
- # SQL Server Authentication DLL
- mssql-jdbc_auth-*.dll
+# SQL Server Authentication DLL
+mssql-jdbc_auth-*.dll
 
- # Environment variables and secrets
- .env
- .env.*
- !.env.example
+# Environment variables
+.env
+.env.*
+!.env.example
 
- # Temporary files
- *.tmp
- *.bak
- # Local database connection
- mssql-jdbc_auth-*.dll
+# Temporary files
+*.tmp
+*.bak
 
- # Local IDE settings
- .idea/
+# Archived source code backups
+*.zip
 
- # Maven build output
- target/
-
- # Archived source code backups
- *.zip
-
- # User uploaded files
- uploads/
+# User uploaded files
+uploads/
