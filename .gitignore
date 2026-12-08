@@ -1,0 +1,64 @@
+ # Maven
+ target/
+ .mvn/wrapper/maven-wrapper.jar
+
+ # IntelliJ IDEA
+ .idea/
+ *.iml
+ *.iws
+ *.ipr
+
+ # Eclipse
+ .apt_generated/
+ .classpath
+ .factorypath
+ .project
+ .settings/
+ .springBeans
+ .sts4-cache
+
+ # NetBeans
+ /nbproject/private/
+ /nbbuild/
+ /dist/
+ /nbdist/
+ /.nb-gradle/
+
+ # VS Code
+ .vscode/
+
+ # Build output
+ build/
+
+ # Logs
+ *.log
+
+ # Operating System
+ .DS_Store
+ Thumbs.db
+
+ # SQL Server Authentication DLL
+ mssql-jdbc_auth-*.dll
+
+ # Environment variables and secrets
+ .env
+ .env.*
+ !.env.example
+
+ # Temporary files
+ *.tmp
+ *.bak
+ # Local database connection
+ mssql-jdbc_auth-*.dll
+
+ # Local IDE settings
+ .idea/
+
+ # Maven build output
+ target/
+
+ # Archived source code backups
+ *.zip
+
+ # User uploaded files
+ uploads/
